@@ -1,4 +1,4 @@
-import { User } from './types';
+import type { User } from './types';
 import { ChatHeader } from './components/header/ChatHeader';
 import { UserList } from './components/users/UserList';
 import { MessageHistory } from './components/messages/MessageHistory';
